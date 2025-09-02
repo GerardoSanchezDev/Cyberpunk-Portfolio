@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server"
 import type { Project } from "@/lib/types"
 
+export const dynamic = "force-static"
+
 // Mock data - replace with your actual database/CMS
 const projects: Project[] = [
   {
